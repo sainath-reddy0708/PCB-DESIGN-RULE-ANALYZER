@@ -1,0 +1,8 @@
+
+PCB DESIGN RULE ANALYSIS REPORT
+========================================
+1. Component LED1 exceeds board boundaries
+2. Track T2: width 0.1 mm is below minimum 0.2 mm
+3. Components R1 and C1: clearance 0.30 mm is below minimum 0.50 mm
+
+Total violations: 3
